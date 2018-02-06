@@ -1,60 +1,50 @@
-单曲
+song
 ----
-用于返回单曲信息 API，返回数据格式为标准 Json
+Query data of a single song
+```
+$api->song($songId)
+```
 
-### 参数
-|参数名|必须|含义|
+|params|require|description|
 |---|---|---|
-|id|是|歌曲编号|
+|songId|√|song id|
 
-### 调用方式
-```
-$API->song($id);
-```
 
-专辑
+album
 ----
-用于返回专辑信息，包含专辑内歌曲的详细信息，返回数据为标准 Json
+Query data of a album
+```
+$api->album($albumId)
+```
 
-### 参数
-|参数名|必须|含义|
+|params|require|description|
 |---|---|---|
-|id|是|专辑编号|
+|albumId|√|album id|
 
-### 调用方式
-```
-$API->album($id);
-```
-
-歌单
+playlist
 ----
-用于返回歌单信息，包含歌单内歌曲的详细信息，返回数据为标准 Json
+Query data of a playlist
+```
+$api->playlist($playlistId)
+```
 
-### 参数
-|参数名|必须|含义|
+|params|require|description|
 |---|---|---|
-|id|是|歌单编号|
+|playlistId|√|playlist id|
 
-### 调用方式
-```
-$API->playlist($id);
-```
 
-搜索
+search
 ----
-对给定的关键词返回搜索结果，返回数据为标准 Json
+Search songs with keyword
+```
+$api->search($keyword, $options)
+```
 
-### 参数
-|参数名|必须|含义|
+|params|require|description|
 |---|---|---|
-|keyword|是|关键词|
-|page|否 (1)|页码|
-|limit|否 (30)|每页包含歌曲数|
+|keyword|√|keyword|
+|options||array, include limit(30), page(1), type|
 
-### 调用方式
-```
-$API->search($keyword,$page,$limit);
-```
 
 歌词
 ----
