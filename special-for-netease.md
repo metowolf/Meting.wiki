@@ -18,3 +18,6 @@ MUSIC_U=*****; buildver=1506310743; resolution=1920x1080; mobilename=MI5; osver=
 ```
 osver=%E7%89%88%E6%9C%AC%2010.13.3%EF%BC%88%E7%89%88%E5%8F%B7%2017D47%EF%BC%89; os=osx; appver=1.5.9; MUSIC_U=*****; channel=netease; 
 ```
+
+顺便提一个还不错的接口, https://music.163.com/song/media/outer/url?id={{id}}.mp3  
+Shun bian there is a good api, https://music.163.com/song/media/outer/url?id={{id}}.mp3
